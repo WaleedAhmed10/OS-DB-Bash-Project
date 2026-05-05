@@ -1,5 +1,5 @@
 # BashProject_DBMS
-
+Made by: Waleed Ahmed (01-131232-093) and Muhammad Usman (01-131232-071)
 ## Description
 
 This project aims to develop a Database Management System (DBMS) that enables users to store and retrieve data from a hard disk. The project is built using Bash scripting and provides a Graphical user interface (GUI) for interacting with the DBMS.
