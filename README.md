@@ -1,4 +1,4 @@
-# BashProject_DBMS
+# Database Bash App Linux
 Made by: Waleed Ahmed (01-131232-093) and Muhammad Usman (01-131232-071)
 ## Description
 
